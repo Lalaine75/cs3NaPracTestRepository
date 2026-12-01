@@ -1,0 +1,3 @@
+Rheian Jay G. Negad
+
+Abstraction is the term for simplifying the code by hiding the more complicated parts from the user.
