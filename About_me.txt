@@ -1,0 +1,1 @@
+Abstraction is when we remove all the unnecessary parts to make it easier and efficient.
