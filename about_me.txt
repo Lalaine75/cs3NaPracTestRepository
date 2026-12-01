@@ -1,0 +1,2 @@
+Jethro Pio Q. Tan
+Abstraction is basically the outer layer of a code where it might seem simple from above but inside the code is actually complex.
