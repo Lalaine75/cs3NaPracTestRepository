@@ -1,0 +1,2 @@
+Naisy Bel A. Daria
+Abstraction - focusing on the whole code functionality, instead of the every element it consists.
