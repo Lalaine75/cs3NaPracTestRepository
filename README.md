@@ -1,2 +1,2 @@
 Edited by Lalaine Llose
-Edited on GitHub by Zian Padillo
+Edited on GitHub by Zian Andre P. Padillo
