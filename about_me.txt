@@ -1,0 +1,2 @@
+Sergio F. Ongbit, Jr.
+Abstraction means to remove unnecesarry parts of a process/code
