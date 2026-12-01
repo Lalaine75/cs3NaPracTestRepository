@@ -1,0 +1,3 @@
+Xandre Bastijn P. Batingkay
+
+Abstraction is hiding the complex internals of a feature and only showing the basic and essential features or interfaces for said feature (essentially, not letting the user see the complicated stuff of your program, only the GUI/input/whatever interface present).
