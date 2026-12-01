@@ -1,3 +1,0 @@
-Vermi Razen Fabular
-
-abstraction - hiding the complicated things in the code to make it more easy and simple for the user to use and nagivate through
