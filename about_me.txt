@@ -1,0 +1,5 @@
+Eizel Faye C. Martinez 
+
+Absrtaction
+- Emitting or deleting the parts in which the code doesnt neccessarilly 
+need to make it simpler/easier to track
