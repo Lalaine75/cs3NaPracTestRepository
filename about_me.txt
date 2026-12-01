@@ -1,0 +1,2 @@
+Chelene Danielle B. Harden
+Abstraction is showing only the necessary or needed things instead of the behind of scenes code.
