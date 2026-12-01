@@ -1,5 +1,2 @@
-
-Xynia Rizaan Guy Herbito
-
-Abstraction is a way for users to not see the code or complex part of it as they dont need it, 
-so that the only thing they see on the interface are the things they need so that it would be complex for them.
+elvin jerald lim
+Abstraction is when you use the parent class as a blueprint.
