@@ -1,0 +1,3 @@
+Therenz R. Ellema
+
+Abstraction means hiding the complex processes or methods and only showing the important features of the program.
