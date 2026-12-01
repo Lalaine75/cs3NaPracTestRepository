@@ -1,0 +1,2 @@
+Zian Andre P. Padillo
+Abstraction is simplifying python code to make it easier to work with
