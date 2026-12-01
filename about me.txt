@@ -1,3 +1,3 @@
 angel Balmonte
 
-abstraction means simplifying the code
+abstraction means simplifying the code to make coding easier.
