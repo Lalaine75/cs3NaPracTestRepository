@@ -1,0 +1,3 @@
+Marcus Paul D. Elona
+Abstraction is the OOP principle in which complicated methods and structures are hidden behind simpler functions, such as an "ON" button using mutiple 
+circuits to power on a tv.
